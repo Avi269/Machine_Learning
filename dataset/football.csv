@@ -1,0 +1,8 @@
+Day,Weather,temp,Humidity,wind,Football
+1,Sunny,Hot,High,weak,No
+2,Sunny,Hot,High,Strong,No
+3,Overcast,Hot,High,weak,yes
+4,Rain,mild,High,weak,yes
+5,Rain,Cool,normal,weak,yes
+6,Rain,Cool,normal,Strong,no
+7,Overcast,Cool,normal,weak,yes
